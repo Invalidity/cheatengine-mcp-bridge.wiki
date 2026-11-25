@@ -8,9 +8,9 @@ memory, scan, disassemble, follow pointers and set breakpoints, all through plai
 | Page | What's in it |
 |---|---|
 | [[Installation]] | Install the server and load the bridge in Cheat Engine |
-| [Connecting a client](Connecting-a-Client) | Claude Code, Codex, VS Code, Cursor, and the TCP relay |
+| [Connecting a client](https://github.com/Invalidity/cheatengine-mcp-bridge/wiki/Connecting-a-Client) | Claude Code, Codex, VS Code, Cursor, and the TCP relay |
 | [[Tools]] | What the 211 tools do, grouped by task |
-| [Safety and settings](Safety-and-Settings) | Profiles that limit what the agent may do, and every setting |
+| [Safety and settings](https://github.com/Invalidity/cheatengine-mcp-bridge/wiki/Safety-and-Settings) | Profiles that limit what the agent may do, and every setting |
 | [[Troubleshooting]] | Fixes for the common problems |
 | [[Testing]] | Offline and live test suites |
 
